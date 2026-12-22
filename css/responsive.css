@@ -1,32 +1,39 @@
 /* ==========================================================================
    RESPONSIVE — Abdur Rob
-   Breakpoints: 1280 / 1024 / 768 / 414 / 390 / 375 / 360 / 320
+   Breakpoints: 1280 / 1024 / 768 / 480 / 360
    ========================================================================== */
 
 /* ---------- 1280px and below ---------- */
 @media (max-width:1280px){
   :root{ --container:1080px; }
   .about-media img{ height:560px; }
+  .nav-links a{ padding:10px 10px; font-size:.82rem; }
 }
 
 /* ---------- 1024px — tablet landscape ---------- */
 @media (max-width:1024px){
   .container{ padding:0 26px; }
   .nav-links{ display:none; }
+  .nav-language-switcher{ display:none; }
   .hamburger{ display:flex; }
 
   .services-grid{ grid-template-columns:repeat(2,1fr); }
+  .service-card,
+  .service-card:nth-child(4),
+  .service-card:nth-child(5){ grid-column:span 1; }
+  .service-card:nth-child(5){ grid-column:1 / -1; }
+
   .projects-grid{ grid-template-columns:repeat(2,1fr); }
-  .process-track{ grid-template-columns:repeat(3,1fr); row-gap:48px; }
+  .process-track{ grid-template-columns:repeat(3,1fr); row-gap:44px; }
   .process-track::before, .process-line-fill{ display:none; }
-  .why-grid{ grid-template-columns:repeat(1,1fr); }
+  .why-grid{ grid-template-columns:repeat(2,1fr); }
   .stats-grid{ grid-template-columns:repeat(2,1fr); row-gap:36px; }
-  .stat-item:nth-child(2){ border-right:none; }
+  .stat-item:nth-child(2){ border-inline-end:none; }
   .stat-item:nth-child(1), .stat-item:nth-child(2){ border-bottom:1px solid var(--border-soft); padding-bottom:30px; }
 
-  .about-grid{ grid-template-columns:1fr; gap:60px; }
+  .about-grid{ grid-template-columns:1fr; gap:56px; }
   .about-media img{ height:480px; }
-  .about-badge{ left:16px; bottom:-24px; }
+  .about-badge{ inset-inline-start:16px; bottom:-24px; }
 
   .contact-grid{ grid-template-columns:1fr; }
   .location-card{ min-height:340px; }
@@ -46,18 +53,24 @@
   h1{ line-height:1.15; }
   .section-head{ margin-bottom:40px; }
 
-  .hero-content{ padding-top:calc(var(--nav-h) + 30px); }
-  .hero-meta{ gap:28px; margin-top:44px; }
+  .hero-content{ padding:calc(var(--nav-h) + 30px) 20px 84px; }
+  .hero-meta{ gap:28px; margin-top:40px; }
   .hero-actions{ flex-direction:column; align-items:stretch; }
   .hero-actions .btn{ width:100%; }
 
   .services-grid{ grid-template-columns:1fr; }
+  .service-card:nth-child(5){ grid-column:span 1; }
   .projects-grid{ grid-template-columns:1fr; }
+  .why-grid{ grid-template-columns:1fr; }
   .process-track{ grid-template-columns:repeat(2,1fr); }
 
   .stats-grid{ grid-template-columns:repeat(2,1fr); }
 
   .gallery-grid{ columns:2 160px; }
+  .lightbox{ padding:68px 18px 28px; }
+  .lightbox-nav{ width:42px; height:42px; }
+  .lightbox-nav.prev{ left:10px; }
+  .lightbox-nav.next{ right:10px; }
 
   .cert-box{ padding:28px; }
   .cert-list li{ flex-direction:column; gap:4px; }
@@ -65,11 +78,12 @@
   .form-grid{ grid-template-columns:1fr; }
   .form-shell{ padding:28px; }
 
-  .modal-body{ padding:28px 24px 34px; }
+  .modal-overlay{ padding:16px; }
+  .modal-body{ padding:26px 22px 32px; }
   .modal-meta{ grid-template-columns:repeat(2,1fr); }
   .modal-gallery{ height:280px; }
 
-  .testi-card{ padding:36px 26px; }
+  .testi-card{ padding:34px 24px; }
   .testi-text{ font-size:1.05rem; }
 
   .footer-grid{ grid-template-columns:1fr 1fr; gap:34px; }
@@ -78,19 +92,25 @@
   .quote-cta{ padding:100px 0; }
 
   .mobile-bar{ display:grid; }
-  body{ padding-bottom:70px; }
-  .back-to-top{ bottom:88px; }
+  body{ padding-bottom:74px; }
+  .back-to-top{ bottom:88px; inset-inline-end:16px; }
   .wa-float{ display:none; }
+  .toast{ bottom:92px; }
 }
 
-/* ---------- 414 / 390 / 375 / 360 phones ---------- */
+/* ---------- 480px and below phones ---------- */
 @media (max-width:480px){
   .container{ padding:0 18px; }
+  .nav-inner{ padding:0 18px; }
+  .nav-actions .btn-sm{ display:none; }
   .eyebrow{ font-size:.66rem; }
-  .hero h1{ font-size:clamp(2rem,9vw,2.6rem); max-width:14ch; }
+  .hero h1{ font-size:clamp(2.1rem,9vw,2.7rem); max-width:14ch; }
   .hero-desc{ font-size:1rem; }
-  .hero-meta{ gap:24px 30px; }
-  .hero-meta strong{ font-size:1.4rem; }
+  .hero-meta{ gap:22px 28px; }
+  .hero-meta strong{ font-size:1.45rem; }
+
+  .language-switcher{ gap:3px; }
+  .lang-btn{ min-width:46px; padding:8px 11px; }
 
   .section-pad{ padding:64px 0; }
   .about{ padding:70px 0; }
@@ -101,16 +121,16 @@
   .about-points{ grid-template-columns:1fr; }
 
   .stats-grid{ grid-template-columns:1fr 1fr; gap:28px 10px; }
-  .stat-item{ border-right:none !important; border-bottom:1px solid var(--border-soft); padding-bottom:24px; }
+  .stat-item{ border-inline-end:none !important; border-bottom:1px solid var(--border-soft); padding-bottom:24px; }
 
   .filter-bar{ gap:8px; }
-  .filter-btn{ padding:8px 16px; font-size:.74rem; }
+  .filter-btn{ padding:8px 15px; font-size:.75rem; }
 
-  .why-me{ padding:90px 0; }
-  .why-item{ padding:30px 22px; }
+  .why-me{ padding:86px 0; }
+  .why-item{ padding:28px 22px; }
 
   .process{ padding:70px 0; }
-  .process-track{ grid-template-columns:1fr 1fr; gap:34px 20px; }
+  .process-track{ grid-template-columns:1fr 1fr; gap:32px 18px; }
 
   .certificate-section{ padding:60px 0; }
 
@@ -129,22 +149,25 @@
   .footer{ padding:56px 0 22px; }
 
   .modal-nav{ width:38px; height:38px; }
-  .modal-nav.prev{ left:10px; } .modal-nav.next{ right:10px; }
+  .modal-nav.prev{ left:10px; }
+  .modal-nav.next{ right:10px; }
+  .ba-slider{ aspect-ratio:4/3; }
   .ba-handle-btn{ width:42px; height:42px; }
 }
 
 /* ---------- 360px and smaller ---------- */
 @media (max-width:360px){
-  .hero h1{ font-size:1.8rem; }
+  .hero h1{ font-size:1.85rem; }
   .hero-label{ font-size:.68rem; }
-  .brand-name{ font-size:1.1rem; }
-  .gallery-grid{ columns:2 140px; }
+  .brand-name{ font-size:1.15rem; }
+  .gallery-grid{ columns:2 135px; }
   .testi-card{ padding:28px 18px; }
   .testi-text{ font-size:.98rem; }
 }
 
 /* ---------- Small height devices (landscape phones) ---------- */
 @media (max-height:480px) and (orientation:landscape){
-  .hero{ min-height:auto; padding:120px 0 60px; }
-  .mobile-menu{ overflow-y:auto; padding:40px 0; }
+  .hero{ min-height:auto; padding:110px 0 56px; }
+  .scroll-indicator{ display:none; }
+  .mobile-menu{ justify-content:flex-start; padding:70px 24px 36px; }
 }

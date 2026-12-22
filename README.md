@@ -1,459 +1,99 @@
-Abdur Rob — MEP & Interior Specialist
+# Abdur Rob — MEP & Interior Services
 
-A premium, modern, responsive static business website for Abdur Rob Miah, an experienced MEP & Interior Specialist based in Al Madaya, Jazan, Saudi Arabia.
-
-The website showcases his experience, services, completed projects, gallery, testimonials, credentials, and contact options.
+A modern, responsive, trilingual (English / Arabic RTL / Bangla) static business website for **Abdur Rob Miah**, an experienced MEP & Interior Services provider based in Al Madaya, Jazan, Saudi Arabia.
 
 ---
 
-✨ Features
+## Features
 
-- Premium dark luxury design
-- Gold accent color system
-- Full-screen hero background
-- Responsive design
-- Mobile-first layout
-- Smooth scrolling
-- Scroll animations
-- Loading animation
-- Animated statistics
-- Service cards
-- Project showcase
-- Project filtering
-- Project detail modal
-- Image gallery
-- Lightbox
-- Before/After image slider
-- Testimonials slider
-- FAQ accordion
-- Request Quote form
-- WhatsApp message generation
-- Email message generation
-- Sticky navigation
-- Mobile navigation
-- Mobile bottom action bar
-- Call / WhatsApp / Email buttons
+- Luxury dark warm-espresso & gold accent design system
+- Trilingual support: **English**, **Arabic (RTL with Cairo typography)**, and **Bangla (Hind Siliguri typography)**
+- Full-screen hero section with subtle Ken Burns motion & quick load sequence
+- Sticky navigation, top scroll progress indicator, active section spy, and accessible fullscreen mobile menu
+- Animated statistics & 6-step process timeline
+- Balanced service cards that pre-fill the Quote Request form when clicked
+- Filterable portfolio projects with full-screen swipeable detail modal and "Request Similar Project" flow
+- Filterable masonry gallery with trilingual captions, source badges, and keyboard/swipe lightbox
+- Responsive Before / After comparison slider (`clip-path` + Pointer Events + keyboard accessible on every screen size)
+- Trilingual RTL-aware client testimonials slider
+- Accessible FAQ accordion with auto-recalculating height across languages
+- Quote request form with validation, **WhatsApp**, **Email**, and **Copy Details** actions
+- One-click copy chips for phone & email, floating WhatsApp CTA, Back-to-Top button, and mobile quick-action bar
+- Open Graph / Twitter social metadata and `HomeAndConstructionBusiness` JSON-LD structured data
 
 ---
 
-🛠️ Technologies
+## Technologies
 
-This project uses only:
+Pure static web stack — no build step, backend, or framework required:
 
 - HTML5
 - CSS3
 - Vanilla JavaScript
 
-No backend or database is required.
-
-No PHP, MySQL, Firebase, React, Bootstrap, or Tailwind is used.
-
 ---
 
-📁 Project Structure
+## Project Structure
 
-abdur-rob-website/
-│
+```text
+Abdur_Rob/
 ├── index.html
-│
 ├── css/
 │   ├── style.css
-│   ├── responsive.css
-│   └── animations.css
-│
+│   ├── animations.css
+│   └── responsive.css
 ├── js/
-│   ├── app.js
-│   ├── navigation.js
-│   ├── projects.js
-│   ├── gallery.js
-│   ├── testimonials.js
-│   └── forms.js
-│
+│   ├── i18n.js          # Central business config (ARM_CONFIG) + EN/AR/BN engine
+│   ├── app.js           # Loader, scroll progress, reveal, counters, FAQ, Before/After, toast
+│   ├── navigation.js    # Sticky navbar, mobile menu, scroll spy
+│   ├── projects.js      # Portfolio projects, filters, detail modal
+│   ├── gallery.js       # Gallery items, filters, lightbox viewer
+│   ├── testimonials.js  # Trilingual RTL-aware testimonials slider
+│   └── forms.js         # Quote validation, WhatsApp/Email/Copy builders
 ├── assets/
-│   ├── images/
 │   ├── icons/
-│   └── videos/
-│
+│   └── images/
 └── README.md
+```
 
 ---
 
-👤 Business Information
+## Business Information
 
-Name: Abdur Rob Miah
+- **Name:** Abdur Rob Miah
+- **Brand:** Abdur Rob — MEP & Interior Services
+- **Experience:** 35+ Years
+- **Completed Projects:** 500+
+- **Location:** Al Madaya, Jazan, Saudi Arabia
+- **Phone / WhatsApp:** `+966 53 888 0914`
+- **Email:** `abdurrob360o@gmail.com`
 
-Brand: Abdur Rob
-
-Professional Title: MEP & Interior Specialist
-
-Experience: 35+ Years
-
-Completed Projects: 500+
-
-Location: Al Madaya, Jazan, Saudi Arabia
-
-Phone: +966 55 008 2140
-
-WhatsApp: +966 55 008 2140
-
-Email: eurovanniron@gmail.com
+> Update contact details in `window.ARM_CONFIG` inside `js/i18n.js` and the matching `tel:` / `wa.me` / `mailto:` links in `index.html`.
 
 ---
 
-🔧 Services
+## Updating Content
 
-The website presents the following services:
-
-Electrical
-
-- Electrical Wiring
-- Lighting Installation
-- DB Installation
-- Generator Work
-- UPS / IPS
-- CCTV
-- Fire Alarm
-- Solar
-- Electrical Troubleshooting
-
-Mechanical
-
-- HVAC
-- AC Installation
-- AC Servicing
-- AC Maintenance
-- Ventilation
-- Ducting
-- Generator Repair
-- Machine Repair
-
-Plumbing
-
-- Water Supply
-- Sanitary Installation
-- Drainage
-- Bathroom Plumbing
-- Pipe Installation
-- Water Tank Installation
-
-Interior & Decoration
-
-- False Ceiling
-- Painting
-- Wall Decoration
-- Flooring
-- Kitchen Work
-- Bathroom Renovation
-- Furniture
-- Decorative Lighting
-- Interior Development
-
-Renovation & Construction
-
-- Home Renovation
-- Apartment Renovation
-- Office Renovation
-- Shop Renovation
-- Restaurant Renovation
-- Civil Work
-- Tiles
-- Waterproofing
+- **Translations & Contact Config:** `js/i18n.js`
+- **Projects:** `PROJECTS` array in `js/projects.js`
+- **Gallery:** `GALLERY_DATA` array in `js/gallery.js`
+- **Reviews:** `TESTIMONIALS` array in `js/testimonials.js` (replace demo reviews with verified testimonials before publishing)
+- **Quote Form Behavior:** `js/forms.js`
 
 ---
 
-🖼️ Adding Images
+## Running Locally
 
-Place website images inside:
+Open `index.html` directly in a browser, or run a local static server:
 
-assets/images/
+```bash
+python3 -m http.server 8080
+```
 
-Recommended folders:
-
-assets/images/
-├── hero/
-├── profile/
-├── projects/
-├── gallery/
-├── certificates/
-└── icons/
-
-Example:
-
-assets/images/hero/hero-01.webp
-assets/images/profile/abdur-rob.webp
-assets/images/projects/project-01.webp
-assets/images/gallery/electrical-01.webp
-
-Use compressed images whenever possible.
-
-WebP format is recommended for better performance.
+Then visit `http://localhost:8080`.
 
 ---
 
-🏗️ Adding Projects
+## License
 
-Project information is managed through JavaScript.
-
-Open:
-
-js/projects.js
-
-Find the project data and add/edit projects there.
-
-Each project can contain:
-
-- Project name
-- Project type
-- Location
-- Year
-- Services
-- Duration
-- Area
-- Description
-- Cover image
-- Gallery images
-- Before image
-- After image
-- Video link
-
-Do not add fake client information.
-
-Replace all demo projects with real project information before publishing.
-
----
-
-⭐ Adding Reviews
-
-Testimonials are managed through:
-
-js/testimonials.js
-
-Replace demo reviews with real client reviews.
-
-Each review can contain:
-
-- Client name
-- Profession/company
-- Project
-- Rating
-- Review text
-- Client photo
-
-Only publish client names/photos with appropriate permission.
-
----
-
-📞 Contact Information
-
-Contact information can be updated in the relevant JavaScript/configuration file.
-
-Current information:
-
-Phone:
-+966 55 008 2140
-
-WhatsApp:
-+966 55 008 2140
-
-Email:
-eurovanniron@gmail.com
-
-Location:
-Al Madaya, Jazan, Saudi Arabia
-
----
-
-💬 WhatsApp Quote System
-
-The website does not use a backend.
-
-When a visitor completes the quotation form and clicks:
-
-Send via WhatsApp
-
-JavaScript creates a formatted message and opens WhatsApp.
-
-The visitor must manually press Send inside WhatsApp.
-
-The website does not automatically send messages.
-
----
-
-📧 Email Quote System
-
-When the visitor clicks:
-
-Send via Email
-
-the website opens the visitor's email application with a pre-filled:
-
-- recipient
-- subject
-- project details
-- contact information
-
-The visitor must manually press Send.
-
----
-
-📝 Updating Website Content
-
-Most text can be edited directly inside:
-
-index.html
-
-Project data:
-
-js/projects.js
-
-Testimonials:
-
-js/testimonials.js
-
-Form functionality:
-
-js/forms.js
-
-General website functionality:
-
-js/app.js
-
-Navigation:
-
-js/navigation.js
-
----
-
-🧪 Running Locally
-
-No server is required for the basic static website.
-
-The simplest method:
-
-1. Download or clone the project.
-2. Open the project folder.
-3. Open "index.html" in a browser.
-
-For better development experience, use VS Code with the Live Server extension.
-
-Then open the local address provided by Live Server.
-
----
-
-🚀 GitHub Deployment
-
-1. Create a GitHub repository
-
-Create a new repository, for example:
-
-abdur-rob-website
-
-2. Upload the project
-
-Upload:
-
-index.html
-css/
-js/
-assets/
-README.md
-
-3. Commit the changes
-
-Example:
-
-git add .
-git commit -m "Initial website"
-git push
-
----
-
-▲ Vercel Deployment
-
-1. Create/login to a Vercel account.
-2. Import the GitHub repository.
-3. Select the project.
-4. No backend configuration is required.
-5. Deploy.
-
-The website can then be accessed through the Vercel-generated domain.
-
-A custom domain can be connected later if required.
-
----
-
-📱 Mobile Support
-
-The website is designed for:
-
-- Mobile phones
-- Tablets
-- Laptops
-- Desktop computers
-- Large screens
-
-Mobile is the primary priority because many potential clients are expected to visit the website from smartphones.
-
----
-
-🔒 Privacy & Data
-
-This website does not store contact or quotation form submissions in a database.
-
-No user account is created.
-
-No admin panel is included.
-
-No personal customer data is permanently stored by the website.
-
-WhatsApp and Email actions are handled through the visitor's own device/application.
-
----
-
-⚠️ Before Publishing
-
-Before deploying the final website:
-
-- Replace demo images.
-- Replace demo projects.
-- Replace demo testimonials.
-- Add the real certificate image.
-- Verify phone number.
-- Verify WhatsApp number.
-- Verify email address.
-- Add correct social media URLs.
-- Add the correct Google Maps location.
-- Check every button.
-- Test the quotation form.
-- Test WhatsApp on mobile.
-- Test email on mobile and desktop.
-- Test all images.
-- Test the website on multiple screen sizes.
-
-Do not publish placeholder information as real business information.
-
----
-
-📌 Future Improvements
-
-The current version intentionally does not include:
-
-- Database
-- Admin panel
-- Login
-- CMS
-- Backend
-- Online payment
-- Online booking
-
-These can be added later if the business requires them.
-
----
-
-📄 License
-
-This website is created for Abdur Rob.
-
-All business content, project photographs, personal photographs, certificates, and client testimonials belong to their respective owners.
-
-Do not reuse private business assets without permission.
+Created for Abdur Rob Miah. All business content, project photographs, personal photographs, certificates, and testimonials belong to their respective owners.

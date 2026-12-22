@@ -1,67 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdur Rob Miah</title>
-<meta name="description" content="Abdur Rob Miah is a MEP & Interior Specialist with 35+ years of experience in electrical, plumbing, interior development and renovation. Based in Al Madaya, Jazan, Saudi Arabia.">
+<title>Abdur Rob Miah — MEP &amp; Interior Services | Jazan, Saudi Arabia</title>
+<meta name="description" content="Abdur Rob Miah provides MEP &amp; Interior Services with 35+ years of practical experience in electrical, plumbing, interior development, civil finishing, and renovation in Al Madaya, Jazan, Saudi Arabia.">
+<meta name="theme-color" content="#261801">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abdur Rob Miah — MEP &amp; Interior Services">
+<meta property="og:description" content="35+ years of hands-on experience in electrical, plumbing, interior decoration, and renovation across Jazan, Saudi Arabia.">
+<meta property="og:image" content="assets/images/hero.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:locale:alternate" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abdur Rob Miah — MEP &amp; Interior Services">
+<meta name="twitter:description" content="35+ years of practical experience in electrical, plumbing, interior development and renovation in Al Madaya, Jazan, Saudi Arabia.">
+<meta name="twitter:image" content="assets/images/hero.jpg">
+
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png">
-<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-32.png">
+
+<!-- Fonts: Fraunces + Inter (Latin), Cairo (Arabic), Hind Siliguri (Bangla) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/animations.css">
 <link rel="stylesheet" href="css/responsive.css">
 
-<style>
-  /* Language switcher — isolated so it does not alter the existing layout */
-  .language-switcher{
-    display:flex;
-    align-items:center;
-    gap:4px;
-    padding:4px;
-    border:1px solid var(--border-soft);
-    border-radius:999px;
-    background:rgba(10,10,9,.55);
-  }
-  .lang-btn{
-    min-width:38px;
-    padding:7px 10px;
-    border:1px solid transparent;
-    border-radius:999px;
-    color:var(--text-secondary);
-    font-size:.72rem;
-    font-weight:600;
-    line-height:1;
-    transition:all var(--dur-fast) var(--ease);
-  }
-  .lang-btn:hover{
-    color:var(--text-primary);
-    border-color:var(--border-strong);
-    background:var(--gold-10);
-  }
-  .lang-btn.active{
-    color:#171208;
-    background:var(--gold);
-    border-color:var(--gold);
-  }
-  .mobile-language-switcher{
-    margin-top:4px;
-    justify-content:center;
-  }
-  @media (max-width:1024px){
-    .nav-language-switcher{ display:none; }
-  }
-  @media (max-width:480px){
-    .language-switcher{ gap:3px; }
-    .lang-btn{ min-width:42px; padding:9px 10px; }
-  }
-  /* Arabic typography/spacing only; existing design tokens remain untouched */
-  html[dir="rtl"] body{ font-family:var(--font-body); }
-  html[dir="rtl"] .nav-links a::after{ transform-origin:right; }
-  html[dir="rtl"] .card-arrow{ flex-direction:row-reverse; }
-</style>
-
+<!-- Structured Data (LocalBusiness) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Abdur Rob Miah — MEP & Interior Services",
+  "description": "MEP & Interior Services with 35+ years of practical experience in electrical, plumbing, interior development, civil finishing, and renovation in Al Madaya, Jazan, Saudi Arabia.",
+  "telephone": "+966538880914",
+  "email": "abdurrob360o@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Al Madaya",
+    "addressRegion": "Jazan",
+    "addressCountry": "SA"
+  },
+  "areaServed": {
+    "@type": "AdministrativeArea",
+    "name": "Jazan Region, Saudi Arabia"
+  },
+  "image": "assets/images/profile.jpg"
+}
+</script>
 </head>
 <body>
+
+<a class="skip-link" href="#main-content" data-i18n="aria.skipToContent">Skip to main content</a>
+
+<!-- Scroll progress bar -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
 <!-- ============================= LOADER ============================= -->
 <div id="loader" aria-hidden="true">
@@ -80,7 +79,7 @@
     </a>
 
     <nav class="nav-links" aria-label="Primary">
-      <a href="#home" data-i18n="nav.home">Home</a>
+      <a href="#home" class="active" data-i18n="nav.home">Home</a>
       <a href="#about" data-i18n="nav.about">About</a>
       <a href="#services" data-i18n="nav.services">Services</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
@@ -92,28 +91,27 @@
     </nav>
 
     <div class="nav-actions">
-
       <div class="language-switcher nav-language-switcher" role="group" data-i18n-aria="aria.chooseLanguage" aria-label="Choose language">
-        <button type="button" class="lang-btn active" data-lang="en">English</button>
-        <button type="button" class="lang-btn" data-lang="ar">العربية</button>
-        <button type="button" class="lang-btn" data-lang="bn">বাংলা</button>
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+        <button type="button" class="lang-btn" data-lang="bn" aria-pressed="false">বাংলা</button>
       </div>
-      <a class="icon-btn" href="https://wa.me/966550082140" target="_blank" rel="noopener" data-i18n-aria="aria.chatWhatsapp" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.02h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.14.82.84-3.06-.19-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.49 3.65-8.14 8.15-8.14 2.18 0 4.22.85 5.76 2.39a8.1 8.1 0 0 1 2.38 5.76c0 4.5-3.66 8.2-8.1 8.2Zm4.47-6.1c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.28.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.11-.5.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.8-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
+      <a class="icon-btn" href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" data-i18n-aria="aria.chatWhatsapp" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.02h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.14.82.84-3.06-.19-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.49 3.65-8.14 8.15-8.14 2.18 0 4.22.85 5.76 2.39a8.1 8.1 0 0 1 2.38 5.76c0 4.5-3.66 8.2-8.1 8.2Zm4.47-6.1c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.97-.14.16-.28.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.11-.5.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.8-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.71 2.62 4.15 3.67.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/></svg>
       </a>
       <a class="btn btn-primary btn-sm" href="#quote" data-i18n="nav.requestQuote">Request Quote</a>
     </div>
 
-    <button class="hamburger" id="hamburger" data-i18n-aria="aria.openMenu" aria-label="Open menu" aria-expanded="false">
+    <button type="button" class="hamburger" id="hamburger" data-i18n-aria="aria.openMenu" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
 
 <!-- Mobile fullscreen menu -->
-<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-  <button class="mobile-menu-close" id="mobileMenuClose" data-i18n-aria="aria.closeMenu" aria-label="Close menu">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" aria-hidden="true">
+  <button type="button" class="mobile-menu-close" id="mobileMenuClose" data-i18n-aria="aria.closeMenu" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
   <a href="#home" data-i18n="nav.home">Home</a>
   <a href="#about" data-i18n="nav.about">About</a>
@@ -125,35 +123,35 @@
   <a href="#faq" data-i18n="nav.faq">FAQ</a>
   <a href="#contact" data-i18n="nav.contact">Contact</a>
 
-    <div class="language-switcher mobile-language-switcher" role="group" data-i18n-aria="aria.chooseLanguage" aria-label="Choose language">
-      <button type="button" class="lang-btn active" data-lang="en">EN</button>
-      <button type="button" class="lang-btn" data-lang="ar">AR</button>
-      <button type="button" class="lang-btn" data-lang="bn">BN</button>
-    </div>
+  <div class="language-switcher mobile-language-switcher" role="group" data-i18n-aria="aria.chooseLanguage" aria-label="Choose language">
+    <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+    <button type="button" class="lang-btn" data-lang="bn" aria-pressed="false">বাংলা</button>
+  </div>
   <div class="mobile-menu-actions">
     <a href="tel:+966538880914" class="btn btn-ghost btn-sm" data-i18n="mobileBar.call">Call</a>
     <a href="#quote" class="btn btn-primary btn-sm" data-i18n="nav.requestQuote">Request Quote</a>
   </div>
 </nav>
 
-<main>
+<main id="main-content">
 
 <!-- ============================= HERO ============================= -->
-<section class="hero ken-burns" id="hero">
+<section class="hero ken-burns" id="home">
   <div class="hero-media">
-    <img src="assets/images/hero.jpg" alt="Premium interior and MEP work environment">
+    <img src="assets/images/hero.jpg" alt="Premium interior and MEP work environment" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-overlay"></div>
 
-  <div class="hero-content" id="home">
+  <div class="hero-content">
     <p class="hero-label" data-i18n="hero.label">MEP &amp; Interior Services</p>
-    <h1 data-i18n="hero.title">35+ Years of Experience in MEP, Interior &amp; Renovation</h1>
+    <h1 data-i18n="hero.title">Abdur Rob Miah</h1>
     <p class="hero-desc" data-i18n="hero.desc">Practical experience in electrical, plumbing, interior development and renovation projects — based in Al Madaya, Jazan, Saudi Arabia.</p>
 
     <div class="hero-actions">
       <a href="#quote" class="btn btn-primary" data-i18n="hero.btnQuote">Request a Quote</a>
-      <a href="https://wa.me/966538880914" target="_blank" rel="noopener" class="btn btn-secondary">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
+      <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
         <span data-i18n="hero.btnWhatsapp">WhatsApp Me</span>
       </a>
       <a href="tel:+966538880914" class="btn btn-ghost" data-i18n="hero.btnCall">Call Now</a>
@@ -162,14 +160,14 @@
     <div class="hero-meta">
       <div><strong>35+</strong><span data-i18n="hero.metaYearsLabel">Years Experience</span></div>
       <div><strong>500+</strong><span data-i18n="hero.metaProjectsLabel">Completed Projects</span></div>
-      <div><strong>Jazan</strong><span data-i18n="hero.metaLocationSub">Saudi Arabia</span></div>
+      <div><strong data-i18n="hero.metaLocationCity">Jazan</strong><span data-i18n="hero.metaLocationSub">Saudi Arabia</span></div>
     </div>
   </div>
 
-  <div class="scroll-indicator">
+  <a href="#about" class="scroll-indicator" data-i18n-aria="aria.scrollDown" aria-label="Scroll to About section">
     <span data-i18n="hero.scroll">Scroll</span>
     <div class="line"></div>
-  </div>
+  </a>
 </section>
 
 <!-- ============================= ABOUT ============================= -->
@@ -177,7 +175,7 @@
   <div class="container about-grid">
     <div class="about-media reveal">
       <div class="frame">
-        <img src="assets/images/profile.jpg" alt="Portrait of Abdur Rob Miah, MEP and Interior Services" loading="lazy">
+        <img src="assets/images/profile.jpg" alt="Portrait of Abdur Rob Miah, MEP and Interior Services" loading="lazy" decoding="async">
       </div>
       <div class="about-badge">
         <strong>35+</strong>
@@ -193,10 +191,10 @@
       <p class="reveal reveal-delay-2" data-i18n="about.p3">Smaller projects may be handled personally, while larger projects are completed with a suitable team.</p>
 
       <ul class="about-points reveal reveal-delay-3">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point1">Direct client communication</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point2">Clear scope, cost &amp; timing</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point3">Scaled team for larger work</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point4">35+ years of hands-on trade</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point1">Direct client communication</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point2">Clear scope, cost &amp; timing</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point3">Scaled team for larger work</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l4 4L19 6"/></svg> <span data-i18n="about.point4">35+ years of hands-on trade</span></li>
       </ul>
 
       <p class="signature reveal reveal-delay-3">Abdur Rob Miah</p>
@@ -208,11 +206,11 @@
 <section class="stats" id="stats">
   <div class="container stats-grid">
     <div class="stat-item reveal">
-      <div class="stat-num"><span data-counter="35">0</span>+</div>
+      <div class="stat-num"><span data-counter="35">35</span>+</div>
       <div class="stat-label" data-i18n="stats.years">Years Experience</div>
     </div>
     <div class="stat-item reveal reveal-delay-1">
-      <div class="stat-num"><span data-counter="500">0</span>+</div>
+      <div class="stat-num"><span data-counter="500">500</span>+</div>
       <div class="stat-label" data-i18n="stats.projects">Completed Projects</div>
     </div>
     <div class="stat-item reveal reveal-delay-2">
@@ -237,38 +235,38 @@
 
     <div class="services-grid">
       <article class="service-card reveal">
-        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg></div>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg></div>
         <h3 data-i18n="services.electricalTitle">Electrical</h3>
         <p data-i18n="services.electricalDesc">Electrical wiring, lighting, solar, UPS / IPS and troubleshooting.</p>
-        <a href="#quote" class="card-arrow"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
-
-      <article class="service-card reveal reveal-delay-2">
-        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c3 3.5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7.5 6-11Z"/></svg></div>
-        <h3 data-i18n="services.plumbingTitle">Plumbing</h3>
-        <p data-i18n="services.plumbingDesc">Water supply, sanitary installation, drainage, bathroom plumbing, pipe installation and water tanks.</p>
-        <a href="#quote" class="card-arrow"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
-
-      <article class="service-card reveal">
-        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
-        <h3 data-i18n="services.interiorTitle">Interior &amp; Decoration</h3>
-        <p data-i18n="services.interiorDesc">False ceiling, painting, wall decoration, flooring, kitchen, bathroom, furniture and decorative lighting.</p>
-        <a href="#quote" class="card-arrow"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#quote" class="card-arrow" data-service-preset="electrical"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
 
       <article class="service-card reveal reveal-delay-1">
-        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 21V8l8-5 8 5v13"/><path d="M4 21h16M9 21v-5h6v5"/><path d="M9 12h.01M15 12h.01"/></svg></div>
-        <h3 data-i18n="services.renovationTitle">Renovation</h3>
-        <p data-i18n="services.renovationDesc">Home, apartment, office, shop and restaurant renovation.</p>
-        <a href="#quote" class="card-arrow"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2c3 3.5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7.5 6-11Z"/></svg></div>
+        <h3 data-i18n="services.plumbingTitle">Plumbing</h3>
+        <p data-i18n="services.plumbingDesc">Water supply, sanitary installation, drainage, bathroom plumbing, pipe installation and water tanks.</p>
+        <a href="#quote" class="card-arrow" data-service-preset="plumbing"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
 
       <article class="service-card reveal reveal-delay-2">
-        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3 data-i18n="services.interiorTitle">Interior &amp; Decoration</h3>
+        <p data-i18n="services.interiorDesc">False ceiling, painting, wall decoration, flooring, kitchen, bathroom, furniture and decorative lighting.</p>
+        <a href="#quote" class="card-arrow" data-service-preset="interior"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M4 21h16M9 21v-5h6v5"/><path d="M9 12h.01M15 12h.01"/></svg></div>
+        <h3 data-i18n="services.renovationTitle">Renovation</h3>
+        <p data-i18n="services.renovationDesc">Home, apartment, office, shop and restaurant renovation.</p>
+        <a href="#quote" class="card-arrow" data-service-preset="renovation"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+
+      <article class="service-card reveal reveal-delay-1">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
         <h3 data-i18n="services.civilTitle">Civil &amp; Finishing</h3>
         <p data-i18n="services.civilDesc">Tiles, waterproofing and related finishing work.</p>
-        <a href="#quote" class="card-arrow"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#quote" class="card-arrow" data-service-preset="civil"><span data-i18n="services.ctaLabel">Request this service</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
     </div>
   </div>
@@ -328,13 +326,13 @@
       <p data-i18n="projectsSection.desc">A sample of residential, commercial and technical work completed across Jazan.</p>
     </div>
 
-    <div class="filter-bar reveal" id="projectFilters">
-      <button class="filter-btn active" data-filter="all" data-i18n="projectsSection.filterAll">All</button>
-      <button class="filter-btn" data-filter="residential" data-i18n="projectsSection.filterResidential">Residential</button>
-      <button class="filter-btn" data-filter="commercial" data-i18n="projectsSection.filterCommercial">Commercial</button>
-      <button class="filter-btn" data-filter="interior" data-i18n="projectsSection.filterInterior">Interior</button>
-      <button class="filter-btn" data-filter="mep" data-i18n="projectsSection.filterMep">MEP</button>
-      <button class="filter-btn" data-filter="renovation" data-i18n="projectsSection.filterRenovation">Renovation</button>
+    <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Filter projects">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="projectsSection.filterAll">All</button>
+      <button type="button" class="filter-btn" data-filter="residential" aria-pressed="false" data-i18n="projectsSection.filterResidential">Residential</button>
+      <button type="button" class="filter-btn" data-filter="commercial" aria-pressed="false" data-i18n="projectsSection.filterCommercial">Commercial</button>
+      <button type="button" class="filter-btn" data-filter="interior" aria-pressed="false" data-i18n="projectsSection.filterInterior">Interior</button>
+      <button type="button" class="filter-btn" data-filter="mep" aria-pressed="false" data-i18n="projectsSection.filterMep">MEP</button>
+      <button type="button" class="filter-btn" data-filter="renovation" aria-pressed="false" data-i18n="projectsSection.filterRenovation">Renovation</button>
     </div>
 
     <div class="projects-grid" id="projectsGrid"><!-- rendered by projects.js --></div>
@@ -342,18 +340,19 @@
 </section>
 
 <!-- Project full-screen modal -->
-<div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" data-i18n-aria="aria.closeDialog" aria-label="Project details">
+<div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true" data-i18n-aria="aria.projectDetails" aria-label="Project details">
   <div class="modal-box">
-    <button class="modal-close" id="modalClose" data-i18n-aria="aria.closeDialog" aria-label="Close">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    <button type="button" class="modal-close" id="modalClose" data-i18n-aria="aria.closeDialog" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <div class="modal-gallery" id="modalGallery">
-      <button class="modal-nav prev" id="modalPrev" data-i18n-aria="aria.prevImage" aria-label="Previous image">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>
+      <button type="button" class="modal-nav prev" id="modalPrev" data-i18n-aria="aria.prevImage" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </button>
-      <button class="modal-nav next" id="modalNext" data-i18n-aria="aria.nextImage" aria-label="Next image">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+      <button type="button" class="modal-nav next" id="modalNext" data-i18n-aria="aria.nextImage" aria-label="Next image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </button>
+      <span class="modal-counter" id="modalCounter" aria-live="polite"></span>
       <div class="modal-dots" id="modalDots"></div>
     </div>
     <div class="modal-body" id="modalBody"><!-- rendered by projects.js --></div>
@@ -369,14 +368,14 @@
       <p data-i18n="galleryPage.desc">A closer look at electrical, mechanical, plumbing, interior and renovation work.</p>
     </div>
 
-    <div class="filter-bar reveal" id="galleryFilters">
-      <button class="filter-btn active" data-filter="all" data-i18n="galleryPage.filterAll">All</button>
-      <button class="filter-btn" data-filter="electrical" data-i18n="galleryPage.filterElectrical">Electrical</button>
-      <button class="filter-btn" data-filter="mechanical" data-i18n="galleryPage.filterMechanical">Mechanical</button>
-      <button class="filter-btn" data-filter="plumbing" data-i18n="galleryPage.filterPlumbing">Plumbing</button>
-      <button class="filter-btn" data-filter="interior" data-i18n="galleryPage.filterInterior">Interior</button>
-      <button class="filter-btn" data-filter="renovation" data-i18n="galleryPage.filterRenovation">Renovation</button>
-      <button class="filter-btn" data-filter="other" data-i18n="galleryPage.filterOther">Other</button>
+    <div class="filter-bar reveal" id="galleryFilters" role="tablist" aria-label="Filter gallery">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="galleryPage.filterAll">All</button>
+      <button type="button" class="filter-btn" data-filter="electrical" aria-pressed="false" data-i18n="galleryPage.filterElectrical">Electrical</button>
+      <button type="button" class="filter-btn" data-filter="mechanical" aria-pressed="false" data-i18n="galleryPage.filterMechanical">Mechanical</button>
+      <button type="button" class="filter-btn" data-filter="plumbing" aria-pressed="false" data-i18n="galleryPage.filterPlumbing">Plumbing</button>
+      <button type="button" class="filter-btn" data-filter="interior" aria-pressed="false" data-i18n="galleryPage.filterInterior">Interior</button>
+      <button type="button" class="filter-btn" data-filter="renovation" aria-pressed="false" data-i18n="galleryPage.filterRenovation">Renovation</button>
+      <button type="button" class="filter-btn" data-filter="other" aria-pressed="false" data-i18n="galleryPage.filterOther">Other</button>
     </div>
 
     <div class="gallery-grid" id="galleryGrid"><!-- rendered by gallery.js --></div>
@@ -384,18 +383,26 @@
 </section>
 
 <!-- Lightbox -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" data-i18n-aria="aria.imageViewer" aria-label="Image viewer">
-  <button class="lightbox-close" id="lightboxClose" data-i18n-aria="aria.closeDialog" aria-label="Close">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></svg>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" data-i18n-aria="aria.imageViewer" aria-label="Image viewer">
+  <button type="button" class="lightbox-close" id="lightboxClose" data-i18n-aria="aria.closeDialog" aria-label="Close">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
-  <button class="lightbox-nav prev" id="lightboxPrev" data-i18n-aria="aria.prevImage" data-i18n-aria="aria.prevImage" aria-label="Previous">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>
+  <button type="button" class="lightbox-nav prev" id="lightboxPrev" data-i18n-aria="aria.prevImage" aria-label="Previous image">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
   </button>
-  <img id="lightboxImg" src="" alt="">
-  <button class="lightbox-nav next" id="lightboxNext" data-i18n-aria="aria.nextImage" aria-label="Next">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+  <figure class="lightbox-figure">
+    <img id="lightboxImg" src="" alt="">
+    <figcaption class="lightbox-meta">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+      <div class="lightbox-sub">
+        <span class="lightbox-source" id="lightboxSource"></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </div>
+    </figcaption>
+  </figure>
+  <button type="button" class="lightbox-nav next" id="lightboxNext" data-i18n-aria="aria.nextImage" aria-label="Next image">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
   </button>
-  <p class="lightbox-caption" id="lightboxCaption"></p>
 </div>
 
 <!-- ============================= BEFORE / AFTER ============================= -->
@@ -404,35 +411,35 @@
     <div class="section-head center reveal">
       <p class="eyebrow" style="justify-content:center" data-i18n="beforeAfter.eyebrow">Transformation</p>
       <h2 data-i18n="beforeAfter.title">Before &amp; After</h2>
-      <p data-i18n="beforeAfter.desc">To check the full image use Desktop view</p>
+      <p data-i18n="beforeAfter.desc">Drag the slider to compare the transformation across selected renovation projects.</p>
     </div>
 
     <div class="ba-wrap reveal">
-      <div class="ba-slider">
-        <img class="ba-before" src="assets/images/before-01.jpg" alt="Before renovation">
+      <div class="ba-slider" id="baSlider" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-i18n-aria="aria.compareSlider" aria-label="Before and after comparison slider">
+        <img class="ba-before" src="assets/images/before-01.jpg" alt="Before renovation" loading="lazy" decoding="async">
         <div class="ba-after-wrap">
-          <img src="assets/images/after-01.jpg" alt="After renovation">
+          <img class="ba-after" src="assets/images/after-01.jpg" alt="After renovation" loading="lazy" decoding="async">
         </div>
         <span class="ba-label before-label" data-i18n="beforeAfter.before">Before</span>
         <span class="ba-label after-label" data-i18n="beforeAfter.after">After</span>
-        <div class="ba-handle">
+        <div class="ba-handle" aria-hidden="true">
           <div class="ba-handle-btn">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M8 6l-5 6 5 6M16 6l5 6-5 6"/></svg>
           </div>
         </div>
       </div>
-      <div class="ba-tabs">
-        <button class="ba-tab active" data-set="1" data-i18n="beforeAfter.tabLiving">Living Space</button>
-        <button class="ba-tab" data-set="2" data-i18n="beforeAfter.tabBathroom">Bathroom</button>
+      <div class="ba-tabs" role="tablist" aria-label="Before and after projects">
+        <button type="button" class="ba-tab active" data-set="1" aria-pressed="true" data-i18n="beforeAfter.tabLiving">Living Space</button>
+        <button type="button" class="ba-tab" data-set="2" aria-pressed="false" data-i18n="beforeAfter.tabBathroom">Bathroom</button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================= WHY CHOOSE US ============================= -->
+<!-- ============================= WHY CHOOSE ME ============================= -->
 <section class="why-me" id="why-me">
   <div class="why-media">
-    <img src="assets/images/why-us-bg.jpg" alt="" loading="lazy">
+    <img src="assets/images/why-us-bg.jpg" alt="" loading="lazy" decoding="async">
   </div>
   <div class="container why-content">
     <div class="section-head center reveal" style="margin-left:auto;margin-right:auto;">
@@ -486,16 +493,16 @@
     <p class="testi-disclaimer reveal" data-i18n="reviews.disclaimer">Sample reviews shown for demonstration purposes — not yet verified client testimonials.</p>
 
     <div class="testi-track-wrap reveal">
-      <div class="testi-track" id="testiTrack"><!-- rendered by testimonials.js --></div>
+      <div class="testi-track" id="testiTrack" aria-live="polite"><!-- rendered by testimonials.js --></div>
     </div>
 
     <div class="testi-controls">
-      <button class="icon-btn" id="testiPrev" data-i18n-aria="aria.prevReview" aria-label="Previous review">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>
+      <button type="button" class="icon-btn" id="testiPrev" data-i18n-aria="aria.prevReview" aria-label="Previous review">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </button>
-      <div class="testi-dots" id="testiDots"></div>
-      <button class="icon-btn" id="testiNext" data-i18n-aria="aria.nextReview" aria-label="Next review">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+      <div class="testi-dots" id="testiDots" role="tablist" aria-label="Review navigation"></div>
+      <button type="button" class="icon-btn" id="testiNext" data-i18n-aria="aria.nextReview" aria-label="Next review">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
       </button>
     </div>
   </div>
@@ -505,15 +512,15 @@
 <section class="certificate-section bg-secondary" id="certificate">
   <div class="container">
     <div class="cert-box reveal">
-      <img src="assets/images/certificate.jpg" alt="Diploma certificate preview" loading="lazy">
+      <img src="assets/images/certificate.jpg" alt="Diploma certificate preview" loading="lazy" decoding="async">
       <div class="cert-info">
         <p class="eyebrow" data-i18n="certificate.eyebrow">Credentials</p>
         <h3 data-i18n="certificate.title">Professional Background</h3>
-        <p style="color:var(--text-secondary)" data-i18n="certificate.desc">A technical foundation built on formal training and decades of applied field experience.</p>
+        <p class="cert-desc" data-i18n="certificate.desc">A technical foundation built on formal training and decades of applied field experience.</p>
         <ul class="cert-list">
-          <li><span data-i18n="certificate.qualification">Qualification</span> <strong>Diploma in Electrical</strong></li>
-          <li><span data-i18n="certificate.institution">Institution</span> <strong>Professional College</strong></li>
-          <li><span data-i18n="certificate.year">Year</span> <strong>1985-87</strong></li>
+          <li><span data-i18n="certificate.qualification">Qualification</span> <strong data-i18n="certificate.qualificationVal">Diploma in Electrical</strong></li>
+          <li><span data-i18n="certificate.institution">Institution</span> <strong data-i18n="certificate.institutionVal">Professional College</strong></li>
+          <li><span data-i18n="certificate.year">Year</span> <strong dir="ltr">1985–87</strong></li>
         </ul>
       </div>
     </div>
@@ -523,7 +530,7 @@
 <!-- ============================= QUOTE CTA ============================= -->
 <section class="quote-cta">
   <div class="quote-media">
-    <img src="assets/images/quote-bg.jpg" alt="" loading="lazy">
+    <img src="assets/images/quote-bg.jpg" alt="" loading="lazy" decoding="async">
   </div>
   <div class="container quote-content reveal">
     <p class="eyebrow" style="justify-content:center" data-i18n="quoteCta.eyebrow">Get Started</p>
@@ -531,7 +538,7 @@
     <p data-i18n="quoteCta.desc">Tell us what you need. Share a few details about your project and we'll prepare a convenient way to discuss the work with you.</p>
     <div class="quote-actions">
       <a href="#quote" class="btn btn-primary" data-i18n="quoteCta.btn1">Request a Free Quote</a>
-      <a href="https://wa.me/966550082140" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="quoteCta.btn2">WhatsApp Us</a>
+      <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="quoteCta.btn2">WhatsApp Me</a>
     </div>
   </div>
 </section>
@@ -548,90 +555,94 @@
     <form class="form-shell reveal" id="quoteForm" novalidate>
       <div class="form-grid">
         <div class="field">
-          <label for="f_name"><span data-i18n="quoteForm.labelName">Full Name</span> <span class="req">*</span></label>
-          <input type="text" id="f_name" name="name" data-i18n-placeholder="quoteForm.phName" placeholder="Your full name">
-          <span class="field-error" id="f_name_error"></span>
+          <label for="f_name"><span data-i18n="quoteForm.labelName">Full Name</span> <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="f_name" name="name" autocomplete="name" required data-i18n-placeholder="quoteForm.phName" placeholder="Your full name">
+          <span class="field-error" id="f_name_error" role="alert"></span>
         </div>
         <div class="field">
-          <label for="f_phone"><span data-i18n="quoteForm.labelPhone">Phone</span> <span class="req">*</span></label>
-          <input type="tel" id="f_phone" name="phone" data-i18n-placeholder="quoteForm.phPhone" placeholder="+966 5X XXX XXXX">
-          <span class="field-error" id="f_phone_error"></span>
+          <label for="f_phone"><span data-i18n="quoteForm.labelPhone">Phone</span> <span class="req" aria-hidden="true">*</span></label>
+          <input type="tel" id="f_phone" name="phone" autocomplete="tel" required dir="ltr" data-i18n-placeholder="quoteForm.phPhone" placeholder="+966 5X XXX XXXX">
+          <span class="field-error" id="f_phone_error" role="alert"></span>
         </div>
         <div class="field">
           <label for="f_whatsapp" data-i18n="quoteForm.labelWhatsapp">WhatsApp</label>
-          <input type="tel" id="f_whatsapp" name="whatsapp" data-i18n-placeholder="quoteForm.phWhatsapp" placeholder="If different from phone">
-          <span class="field-error" id="f_whatsapp_error"></span>
+          <input type="tel" id="f_whatsapp" name="whatsapp" dir="ltr" data-i18n-placeholder="quoteForm.phWhatsapp" placeholder="If different from phone">
+          <span class="field-error" id="f_whatsapp_error" role="alert"></span>
         </div>
         <div class="field">
           <label for="f_email" data-i18n="quoteForm.labelEmail">Email</label>
-          <input type="email" id="f_email" name="email" data-i18n-placeholder="quoteForm.phEmail" placeholder="you@example.com">
-          <span class="field-error" id="f_email_error"></span>
+          <input type="email" id="f_email" name="email" autocomplete="email" dir="ltr" data-i18n-placeholder="quoteForm.phEmail" placeholder="you@example.com">
+          <span class="field-error" id="f_email_error" role="alert"></span>
         </div>
         <div class="field">
-          <label for="f_projectType"><span data-i18n="quoteForm.labelProjectType">Project Type</span> <span class="req">*</span></label>
-          <select id="f_projectType" name="projectType">
+          <label for="f_projectType"><span data-i18n="quoteForm.labelProjectType">Project Type</span> <span class="req" aria-hidden="true">*</span></label>
+          <select id="f_projectType" name="projectType" required>
             <option value="" data-i18n="quoteForm.phProjectType">Select project type</option>
-            <option data-i18n="quoteForm.optResidential">Residential</option>
-            <option data-i18n="quoteForm.optCommercial">Commercial</option>
-            <option data-i18n="quoteForm.optOffice">Office</option>
-            <option data-i18n="quoteForm.optRestaurant">Restaurant</option>
-            <option data-i18n="quoteForm.optShop">Shop</option>
-            <option data-i18n="quoteForm.optHotel">Hotel</option>
-            <option data-i18n="quoteForm.optIndustrial">Industrial</option>
-            <option data-i18n="quoteForm.optOther">Other</option>
+            <option value="residential" data-i18n="quoteForm.optResidential">Residential</option>
+            <option value="commercial" data-i18n="quoteForm.optCommercial">Commercial</option>
+            <option value="office" data-i18n="quoteForm.optOffice">Office</option>
+            <option value="restaurant" data-i18n="quoteForm.optRestaurant">Restaurant</option>
+            <option value="shop" data-i18n="quoteForm.optShop">Shop</option>
+            <option value="hotel" data-i18n="quoteForm.optHotel">Hotel</option>
+            <option value="industrial" data-i18n="quoteForm.optIndustrial">Industrial</option>
+            <option value="other" data-i18n="quoteForm.optOther">Other</option>
           </select>
-          <span class="field-error" id="f_projectType_error"></span>
+          <span class="field-error" id="f_projectType_error" role="alert"></span>
         </div>
         <div class="field">
-          <label for="f_location"><span data-i18n="quoteForm.labelLocation">Project Location</span> <span class="req">*</span></label>
-          <input type="text" id="f_location" name="location" data-i18n-placeholder="quoteForm.phLocation" placeholder="City / area">
-          <span class="field-error" id="f_location_error"></span>
+          <label for="f_location"><span data-i18n="quoteForm.labelLocation">Project Location</span> <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="f_location" name="location" required data-i18n-placeholder="quoteForm.phLocation" placeholder="City / area">
+          <span class="field-error" id="f_location_error" role="alert"></span>
         </div>
         <div class="field">
-          <label for="f_service"><span data-i18n="quoteForm.labelService">Required Service</span> <span class="req">*</span></label>
-          <select id="f_service" name="service">
+          <label for="f_service"><span data-i18n="quoteForm.labelService">Required Service</span> <span class="req" aria-hidden="true">*</span></label>
+          <select id="f_service" name="service" required>
             <option value="" data-i18n="quoteForm.phService">Select a service</option>
-            <option data-i18n="quoteForm.svcElectrical">Electrical</option>
-            <option data-i18n="quoteForm.svcPlumbing">Plumbing</option>
-            <option data-i18n="quoteForm.svcInterior">Interior</option>
-            <option data-i18n="quoteForm.svcHomeDecoration">Home Decoration</option>
-            <option data-i18n="quoteForm.svcRenovation">Renovation</option>
-            <option data-i18n="quoteForm.svcCivilWork">Civil Work</option>
-            <option data-i18n="quoteForm.svcFireAlarm">Fire Alarm</option>
-            <option data-i18n="quoteForm.svcSolar">Solar</option>
-            <option data-i18n="quoteForm.svcUPS">UPS / IPS</option>
-            <option data-i18n="quoteForm.svcMultiple">Multiple Services</option>
+            <option value="electrical" data-i18n="quoteForm.svcElectrical">Electrical</option>
+            <option value="plumbing" data-i18n="quoteForm.svcPlumbing">Plumbing</option>
+            <option value="interior" data-i18n="quoteForm.svcInterior">Interior</option>
+            <option value="home-decoration" data-i18n="quoteForm.svcHomeDecoration">Home Decoration</option>
+            <option value="renovation" data-i18n="quoteForm.svcRenovation">Renovation</option>
+            <option value="civil" data-i18n="quoteForm.svcCivilWork">Civil Work</option>
+            <option value="fire-alarm" data-i18n="quoteForm.svcFireAlarm">Fire Alarm</option>
+            <option value="solar" data-i18n="quoteForm.svcSolar">Solar</option>
+            <option value="ups" data-i18n="quoteForm.svcUPS">UPS / IPS</option>
+            <option value="multiple" data-i18n="quoteForm.svcMultiple">Multiple Services</option>
           </select>
-          <span class="field-error" id="f_service_error"></span>
+          <span class="field-error" id="f_service_error" role="alert"></span>
         </div>
         <div class="field">
           <label for="f_area" data-i18n="quoteForm.labelArea">Project Area / Size</label>
           <input type="text" id="f_area" name="area" data-i18n-placeholder="quoteForm.phArea" placeholder="e.g. 200 m²">
-          <span class="field-error" id="f_area_error"></span>
+          <span class="field-error" id="f_area_error" role="alert"></span>
         </div>
         <div class="field">
           <label for="f_budget" data-i18n="quoteForm.labelBudget">Estimated Budget</label>
           <input type="text" id="f_budget" name="budget" data-i18n-placeholder="quoteForm.phBudget" placeholder="Optional">
-          <span class="field-error" id="f_budget_error"></span>
+          <span class="field-error" id="f_budget_error" role="alert"></span>
         </div>
         <div class="field">
           <label for="f_startDate" data-i18n="quoteForm.labelStartDate">Expected Start Date</label>
-          <input type="text" id="f_startDate" name="startDate" data-i18n-placeholder="quoteForm.phStartDate" placeholder="e.g. Next month" onfocus="(this.type='date')">
-          <span class="field-error" id="f_startDate_error"></span>
+          <input type="text" id="f_startDate" name="startDate" data-i18n-placeholder="quoteForm.phStartDate" placeholder="e.g. Next month">
+          <span class="field-error" id="f_startDate_error" role="alert"></span>
         </div>
         <div class="field full">
-          <label for="f_description"><span data-i18n="quoteForm.labelDescription">Project Description</span> <span class="req">*</span></label>
-          <textarea id="f_description" name="description" data-i18n-placeholder="quoteForm.phDescription" placeholder="Briefly describe what you need done"></textarea>
-          <span class="field-error" id="f_description_error"></span>
+          <label for="f_description"><span data-i18n="quoteForm.labelDescription">Project Description</span> <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="f_description" name="description" required data-i18n-placeholder="quoteForm.phDescription" placeholder="Briefly describe what you need done"></textarea>
+          <span class="field-error" id="f_description_error" role="alert"></span>
         </div>
       </div>
 
       <div class="form-actions">
         <button type="button" class="btn btn-primary" id="sendWhatsapp">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
           <span data-i18n="quoteForm.btnWhatsapp">Send via WhatsApp</span>
         </button>
         <button type="button" class="btn btn-secondary" id="sendEmail" data-i18n="quoteForm.btnEmail">Send via Email</button>
+        <button type="button" class="btn btn-ghost" id="copyQuote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span data-i18n="quoteForm.btnCopy">Copy Details</span>
+        </button>
       </div>
       <p class="form-note" data-i18n="quoteForm.note">This form does not submit automatically. It prepares your message — you'll press Send yourself in WhatsApp or your email app.</p>
     </form>
@@ -644,39 +655,53 @@
     <div class="contact-info reveal">
       <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
       <h2>Abdur Rob Miah</h2>
-      <p data-i18n="contact.desc">MEP &amp; Interior Specialist &middot; Al Madaya, Jazan, Saudi Arabia</p>
+      <p data-i18n="contact.desc">MEP &amp; Interior Services &middot; Al Madaya, Jazan, Saudi Arabia</p>
 
       <div class="contact-list">
         <div class="contact-row">
-          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92Z"/></svg></div>
-          <div><span data-i18n="contact.phoneLabel">Phone</span><strong>+966 53 888 0914</strong></div>
+          <a href="tel:+966538880914" class="contact-row-main">
+            <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92Z"/></svg></div>
+            <div><span data-i18n="contact.phoneLabel">Phone</span><strong dir="ltr">+966 53 888 0914</strong></div>
+          </a>
+          <button type="button" class="copy-chip" data-copy="+966 53 888 0914" data-i18n-aria="aria.copyPhone" aria-label="Copy phone number">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
         </div>
         <div class="contact-row">
-          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg></div>
-          <div><span data-i18n="contact.whatsappLabel">WhatsApp</span><strong>+966 53 888 0914</strong></div>
+          <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" class="contact-row-main">
+            <div class="ci-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg></div>
+            <div><span data-i18n="contact.whatsappLabel">WhatsApp</span><strong dir="ltr">+966 53 888 0914</strong></div>
+          </a>
         </div>
         <div class="contact-row">
-          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z" opacity="0"/><path d="M3 6l9 7 9-7"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg></div>
-          <div><span data-i18n="contact.emailLabel">Email</span><strong>abdurrob360o@gmail.com</strong></div>
+          <a href="mailto:abdurrob360o@gmail.com" class="contact-row-main">
+            <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6l9 7 9-7"/><rect x="3" y="4" width="18" height="16" rx="2"/></svg></div>
+            <div><span data-i18n="contact.emailLabel">Email</span><strong dir="ltr">abdurrob360o@gmail.com</strong></div>
+          </a>
+          <button type="button" class="copy-chip" data-copy="abdurrob360o@gmail.com" data-i18n-aria="aria.copyEmail" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
         </div>
         <div class="contact-row">
-          <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-          <div><span data-i18n="contact.locationLabel">Location</span><strong data-i18n="contact.locationVal">Al Madaya, Jazan, Saudi Arabia</strong></div>
+          <div class="contact-row-main">
+            <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <div><span data-i18n="contact.locationLabel">Location</span><strong data-i18n="contact.locationVal">Al Madaya, Jazan, Saudi Arabia</strong></div>
+          </div>
         </div>
       </div>
 
       <div class="contact-actions">
         <a href="tel:+966538880914" class="btn btn-primary" data-i18n="contact.btnCall">Call</a>
-        <a href="https://wa.me/966538880914" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="contact.btnWhatsapp">WhatsApp</a>
+        <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="contact.btnWhatsapp">WhatsApp</a>
         <a href="mailto:abdurrob360o@gmail.com" class="btn btn-ghost" data-i18n="contact.btnEmail">Email</a>
       </div>
     </div>
 
     <div class="location-card reveal">
-      <img src="assets/images/contact-bg.jpg" alt="" loading="lazy">
+      <img src="assets/images/contact-bg.jpg" alt="" loading="lazy" decoding="async">
       <div class="location-card-content">
         <div class="location-pin">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
         </div>
         <h4 data-i18n="contact.cardTitle">Al Madaya, Jazan</h4>
         <p data-i18n="contact.cardDesc">Saudi Arabia — serving residential, commercial and industrial clients across the Jazan region. Exact address available on request.</p>
@@ -695,43 +720,43 @@
 
     <div class="faq-list reveal">
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q1">What services do you provide?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q1">What services do you provide?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a1">Electrical, plumbing, interior, decoration, renovation, civil work, solar and UPS / IPS.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q2">Do you handle residential and commercial projects?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q2">Do you handle residential and commercial projects?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a2">Yes. Work is completed across homes, offices, restaurants, shops, hotels and industrial sites.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q3">Do you work on small projects?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q3">Do you work on small projects?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a3">Yes, smaller jobs are welcome and are often handled personally rather than through a full team.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q4">How do you calculate project cost?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q4">How do you calculate project cost?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a4">Cost is discussed after reviewing the project scope, materials needed and site conditions — there are no fixed online prices.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q5">Do you provide site visits?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q5">Do you provide site visits?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a5">Yes, a site visit can be arranged to assess the work before finalizing scope and cost.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q6">Can you handle complete MEP and interior work?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q6">Can you handle complete MEP and interior work?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a6">Yes, from technical MEP systems through to full interior finishing, either as separate services or one combined project.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q7">How can I request a quotation?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q7">How can I request a quotation?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a7">Use the quote form on this site to send your details via WhatsApp or email, or contact directly by phone.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q8">How can I contact you quickly?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q8">How can I contact you quickly?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a8">WhatsApp and phone are the fastest ways to reach out — both are available at +966 53 888 0914.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q9">Do you provide a team for larger projects?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q9">Do you provide a team for larger projects?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a9">Yes, an experienced team is brought in whenever the size or nature of the project requires it.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" aria-expanded="false" data-i18n="faq.q10">Which areas do you serve?<span class="plus"></span></button>
+        <button type="button" class="faq-q" aria-expanded="false"><span data-i18n="faq.q10">Which areas do you serve?</span><span class="plus" aria-hidden="true"></span></button>
         <div class="faq-a"><p data-i18n="faq.a10">Work is based in Al Madaya, Jazan, and covers surrounding areas across the Jazan region of Saudi Arabia.</p></div>
       </div>
     </div>
@@ -769,10 +794,10 @@
       <div>
         <h5 data-i18n="footer.getInTouch">Get in Touch</h5>
         <div class="footer-links">
-          <a href="tel:+966538880914">+966 538880914</a>
-          <a href="https://wa.me/966538880914" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="mailto:abdurrob360o@gmail.com">abdurrob360o@gmail.com</a>
-          <a href="#contact">Al Madaya, Jazan, Saudi Arabia</a>
+          <a href="tel:+966538880914" dir="ltr">+966 53 888 0914</a>
+          <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" data-i18n="contact.btnWhatsapp">WhatsApp</a>
+          <a href="mailto:abdurrob360o@gmail.com" dir="ltr">abdurrob360o@gmail.com</a>
+          <a href="#contact" data-i18n="contact.locationVal">Al Madaya, Jazan, Saudi Arabia</a>
         </div>
       </div>
     </div>
@@ -784,22 +809,29 @@
 </footer>
 
 <!-- ============================= FLOATING UI ============================= -->
-<a href="https://wa.me/966538880914" target="_blank" rel="noopener" class="wa-float pulse-ring" data-i18n-aria="aria.chatWhatsapp" aria-label="Chat on WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.02h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.14.82.84-3.06-.19-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.49 3.65-8.14 8.15-8.14 2.18 0 4.22.85 5.76 2.39a8.1 8.1 0 0 1 2.38 5.76c0 4.5-3.66 8.2-8.1 8.2Z"/></svg>
+<a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" class="wa-float pulse-ring" data-i18n-aria="aria.chatWhatsapp" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm0 18.02h-.01a8.1 8.1 0 0 1-4.14-1.13l-.3-.18-3.14.82.84-3.06-.19-.31a8.1 8.1 0 0 1-1.25-4.35c0-4.49 3.65-8.14 8.15-8.14 2.18 0 4.22.85 5.76 2.39a8.1 8.1 0 0 1 2.38 5.76c0 4.5-3.66 8.2-8.1 8.2Z"/></svg>
 </a>
+
+<button type="button" class="back-to-top" id="backToTop" data-i18n-aria="aria.backToTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- Toast notification -->
+<div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
 <!-- Fixed mobile bottom bar -->
 <nav class="mobile-bar" aria-label="Quick actions">
   <a href="tel:+966538880914">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92Z"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92Z"/></svg>
     <span data-i18n="mobileBar.call">Call</span>
   </a>
-  <a href="https://wa.me/966538880914" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
+  <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
     <span data-i18n="mobileBar.whatsapp">WhatsApp</span>
   </a>
   <a href="#quote" class="quote-tab">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
     <span data-i18n="mobileBar.quote">Quote</span>
   </a>
 </nav>
