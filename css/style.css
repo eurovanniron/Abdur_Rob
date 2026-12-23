@@ -1923,8 +1923,26 @@ html[dir="rtl"] .contact-row:hover{ transform:translateX(-5px); }
   display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
   font-size:.82rem; color:var(--text-muted);
 }
-.footer-bottom a{ color:var(--text-muted); }
+.footer-bottom a{ color:var(--text-muted); transition:color var(--dur-fast) var(--ease); }
 .footer-bottom a:hover{ color:var(--gold-bright); }
+.built-by-link{
+  position:relative;
+  display:inline-block;
+  color:var(--text-secondary) !important;
+  padding-bottom:2px;
+}
+.built-by-link::after{
+  content:'';
+  position:absolute;
+  left:0; right:0; bottom:0;
+  height:1px;
+  background:var(--gold-gradient);
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform var(--dur-fast) var(--ease);
+}
+html[dir="rtl"] .built-by-link::after{ transform-origin:right; }
+.built-by-link:hover::after{ transform:scaleX(1); }
 
 /* ---------- Mobile Bottom Bar ---------- */
 .mobile-bar{
