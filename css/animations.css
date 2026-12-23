@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ANIMATIONS — Abdur Rob
+   ANIMATIONS — Abdur Rob (Living Motion Keyframes)
    ========================================================================== */
 
 @keyframes fadeIn{
@@ -12,12 +12,48 @@
   to{ opacity:1; transform:translateY(0); }
 }
 
+@keyframes cardPopIn{
+  from{ opacity:0; transform:translateY(16px) scale(.96); }
+  to{ opacity:1; transform:translateY(0) scale(1); }
+}
+
 @keyframes gentlePulse{
-  0%,100%{ box-shadow:0 0 0 0 rgba(201,162,75,0.35); }
-  50%{ box-shadow:0 0 0 10px rgba(201,162,75,0); }
+  0%,100%{ box-shadow:0 0 0 0 rgba(212,175,90,0.45); }
+  50%{ box-shadow:0 0 0 12px rgba(212,175,90,0); }
 }
 
 .pulse-ring{ animation:gentlePulse 2.6s ease-in-out infinite; }
+
+@keyframes livePulse{
+  0%{ transform:scale(1); opacity:.85; }
+  70%{ transform:scale(2.2); opacity:0; }
+  100%{ transform:scale(2.2); opacity:0; }
+}
+
+@keyframes ambientFloatA{
+  0%{ transform:translate3d(0, 0, 0) scale(1); }
+  100%{ transform:translate3d(48px, 34px, 0) scale(1.14); }
+}
+
+@keyframes ambientFloatB{
+  0%{ transform:translate3d(0, 0, 0) scale(1); }
+  100%{ transform:translate3d(-44px, -32px, 0) scale(1.16); }
+}
+
+@keyframes gentleFloat{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-8px); }
+}
+
+@keyframes textShimmer{
+  0%{ background-position:0% 50%; }
+  100%{ background-position:240% 50%; }
+}
+
+@keyframes handleBreathe{
+  0%,100%{ box-shadow:0 10px 26px rgba(0,0,0,0.52), 0 0 0 4px rgba(212,175,90,0.22); }
+  50%{ box-shadow:0 10px 30px rgba(0,0,0,0.6), 0 0 0 11px rgba(244,216,140,0.12); }
+}
 
 @keyframes spin{
   to{ transform:rotate(360deg); }
@@ -35,9 +71,9 @@
 
 /* Subtle form field focus highlight when prefilled from a service/project CTA */
 @keyframes fieldGlow{
-  0%{ box-shadow:0 0 0 0 rgba(201,162,75,0.65); border-color:var(--gold-bright); }
-  50%{ box-shadow:0 0 0 6px rgba(201,162,75,0.22); border-color:var(--gold); }
-  100%{ box-shadow:0 0 0 0 rgba(201,162,75,0); }
+  0%{ box-shadow:0 0 0 0 rgba(244,216,140,0.72); border-color:var(--gold-bright); }
+  50%{ box-shadow:0 0 0 7px rgba(212,175,90,0.22); border-color:var(--gold); }
+  100%{ box-shadow:0 0 0 0 rgba(212,175,90,0); }
 }
 
 /* Reduced motion overrides are handled globally in style.css */

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Abdur Rob Miah — MEP &amp; Interior Services | Jazan, Saudi Arabia</title>
 <meta name="description" content="Abdur Rob Miah provides MEP &amp; Interior Services with 35+ years of practical experience in electrical, plumbing, interior development, civil finishing, and renovation in Al Madaya, Jazan, Saudi Arabia.">
-<meta name="theme-color" content="#261801">
+<meta name="theme-color" content="#0b0d11">
 
 <!-- Open Graph / Social Sharing -->
 <meta property="og:type" content="website">
@@ -61,6 +61,9 @@
 
 <!-- Scroll progress bar -->
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Ambient pointer aura (desktop only) -->
+<div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
 
 <!-- ============================= LOADER ============================= -->
 <div id="loader" aria-hidden="true">
@@ -142,19 +145,28 @@
     <img src="assets/images/hero.jpg" alt="Premium interior and MEP work environment" fetchpriority="high" decoding="async">
   </div>
   <div class="hero-overlay"></div>
+  <div class="hero-ambient" aria-hidden="true">
+    <span class="ambient-orb orb-gold"></span>
+    <span class="ambient-orb orb-sapphire"></span>
+  </div>
+  <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
 
   <div class="hero-content">
+    <div class="hero-status">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span data-i18n="hero.status">Available for Projects &middot; Jazan, KSA</span>
+    </div>
     <p class="hero-label" data-i18n="hero.label">MEP &amp; Interior Services</p>
-    <h1 data-i18n="hero.title">Abdur Rob Miah</h1>
+    <h1 class="text-shimmer" data-i18n="hero.title">Abdur Rob Miah</h1>
     <p class="hero-desc" data-i18n="hero.desc">Practical experience in electrical, plumbing, interior development and renovation projects — based in Al Madaya, Jazan, Saudi Arabia.</p>
 
     <div class="hero-actions">
-      <a href="#quote" class="btn btn-primary" data-i18n="hero.btnQuote">Request a Quote</a>
-      <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+      <a href="#quote" class="btn btn-primary btn-magnetic" data-i18n="hero.btnQuote">Request a Quote</a>
+      <a href="https://wa.me/966538880914" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-magnetic">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Z"/></svg>
         <span data-i18n="hero.btnWhatsapp">WhatsApp Me</span>
       </a>
-      <a href="tel:+966538880914" class="btn btn-ghost" data-i18n="hero.btnCall">Call Now</a>
+      <a href="tel:+966538880914" class="btn btn-ghost btn-magnetic" data-i18n="hero.btnCall">Call Now</a>
     </div>
 
     <div class="hero-meta">
@@ -814,7 +826,11 @@
 </a>
 
 <button type="button" class="back-to-top" id="backToTop" data-i18n-aria="aria.backToTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  <svg class="btt-ring" viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="btt-ring-track" cx="24" cy="24" r="22"></circle>
+    <circle class="btt-ring-fill" id="bttRingFill" cx="24" cy="24" r="22"></circle>
+  </svg>
+  <svg class="btt-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
 <!-- Toast notification -->

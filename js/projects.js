@@ -224,6 +224,7 @@
         </div>
       </article>`
     ).join("");
+    window.ARM_bindInteractiveCards?.("#projectsGrid .project-card", true);
   }
   renderGrid();
 
@@ -238,9 +239,17 @@
         b.setAttribute("aria-pressed", String(active));
       });
       activeFilter = btn.dataset.filter;
+      let visibleIdx = 0;
       grid.querySelectorAll(".project-card").forEach((card) => {
         const match = activeFilter === "all" || card.dataset.category === activeFilter;
         card.classList.toggle("hidden-card", !match);
+        card.classList.remove("pop-in");
+        if (match) {
+          void card.offsetWidth;
+          card.style.animationDelay = `${Math.min(visibleIdx * 55, 280)}ms`;
+          card.classList.add("pop-in");
+          visibleIdx++;
+        }
       });
     });
   }

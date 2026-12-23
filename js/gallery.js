@@ -163,7 +163,7 @@
         const title = tr(item.title);
         const srcText = sourceLabel(item.sourceType);
         return `
-        <figure class="gallery-item" data-index="${idx}" tabindex="0" role="button" aria-label="${title} — ${srcText}">
+        <figure class="gallery-item" data-index="${idx}" style="animation-delay:${Math.min(idx * 40, 280)}ms" tabindex="0" role="button" aria-label="${title} — ${srcText}">
           <img src="${item.image}" alt="${title}" loading="lazy" decoding="async">
           <figcaption class="g-overlay">
             <span class="g-caption">${title}</span>

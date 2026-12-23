@@ -60,6 +60,7 @@
       },
       brand: { tag: "MEP & Interior" },
       hero: {
+        status: "Available for Projects · Jazan, KSA",
         label: "MEP & Interior Services",
         title: "Abdur Rob Miah",
         desc: "Practical experience in electrical, plumbing, interior development and renovation projects — based in Al Madaya, Jazan, Saudi Arabia.",
@@ -356,6 +357,7 @@
       },
       brand: { tag: "MEP & Interior" },
       hero: {
+        status: "متاح لاستقبال المشاريع · جازان، السعودية",
         label: "خدمات الأعمال الكهروميكانيكية والديكور الداخلي",
         title: "عبدالرب ميا",
         desc: "خبرة عملية في أعمال الكهرباء والسباكة وتطوير الديكور الداخلي ومشاريع الترميم — مقرنا في المدية، جازان، المملكة العربية السعودية.",
@@ -652,6 +654,7 @@
       },
       brand: { tag: "MEP & Interior" },
       hero: {
+        status: "নতুন প্রজেক্টের জন্য উপলব্ধ · জাজান, সৌদি আরব",
         label: "এমইপি ও ইন্টেরিয়র সেবা",
         title: "আব্দুর রব মিয়া",
         desc: "বৈদ্যুতিক, প্লাম্বিং, ইন্টেরিয়র ডেভেলপমেন্ট ও রেনোভেশন প্রজেক্টে বাস্তব অভিজ্ঞতা — অবস্থান আল মাদায়া, জাজান, সৌদি আরব।",
